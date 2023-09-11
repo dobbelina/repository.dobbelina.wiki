@@ -42,5 +42,6 @@ docker run -d \
 
 1. Precompiled binaries are available for x64 architecture on the [release's page](https://github.com/FlareSolverr/FlareSolverr/releases).
 2. Download and execute the Flaresolverr binary. Configuration can be changed using environment variables.
+3. [Kodi Flaresolverr Autostarter For Windows](https://github.com/dobbelina/repository.dobbelina/issues/1171)
 
 #### Other options and more info can be found on the [Flaresolverr Github](https://github.com/FlareSolverr/FlareSolverr/blob/master/README.md)
