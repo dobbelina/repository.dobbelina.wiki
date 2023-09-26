@@ -16,7 +16,7 @@ Kodi Logfile Uploader simplifies the process of sharing debug logs. When run, it
 5. Go into Cumination and open the site (wait for the error message)
 6. Come out of cumination
 7. Disable Debug logging
-8. launch Kodi Logfile uploader and upload your log
+8. launch Kodi Logfile uploader and upload your log providing a URL that you can add to the bug report.
 
 ### 2. Using Kodi Logfile Uploader from Cumination
 
