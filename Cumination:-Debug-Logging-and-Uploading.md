@@ -13,7 +13,7 @@ Kodi Logfile Uploader simplifies the process of sharing debug logs. When run, it
 2. Navigate to "Settings".
 3. Under the "Advanced" tab, find and select "Toggle Kodi Debug Log on or Off". This will enable or disable the debug log as needed.
 4. Restart Kodi (Important)
-5. Go into Cumination and open the site (wait for the error message)
+5. Go into Cumination and open the site (wait for the error message) to re-create the error
 6. Come out of cumination
 7. Disable Debug logging
 8. launch Kodi Logfile uploader and upload your log providing a URL that you can add to the bug report.
